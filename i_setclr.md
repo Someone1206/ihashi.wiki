@@ -24,6 +24,7 @@ Always `0`
 
 ## Details
 This function aims at providing **similar** results across different platforms. If some feature is available on one but not on the other, this will ignore that feature for both of them.
+
 **For Example:**
 ```c
 IhashiSetClr(IFG_ITALICS);
