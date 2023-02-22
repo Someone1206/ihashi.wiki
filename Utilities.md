@@ -1,13 +1,13 @@
 # ihashi provides the following utilities
 ## Functions:
- * `int IhashiInit()`
- * `int IhashiSetClr(unsigned int clr)`
- * `int IhashiSetClrMax(unsigned int clr)`
- * `int IhashiResetClr()`
- * `int IhashiPrintfClr(unsigned int clr, const char* fmt, ...)`
- * `int IhashiPrintfClrMax(unsigned int clr, const char* fmt, ...)`
- * `int IhashiPrintClr(unsigned int clr, const char* str)`
- * `int IhashiPrintClrMax(unsigned int clr, const char* str)`
+ * `[int IhashiInit()](./i_init.md)`
+ * `[int IhashiSetClr(unsigned int clr)](./i_setclr.md)`
+ * `[int IhashiSetClrMax(unsigned int clr)](./i_setclrmax.md)`
+ * `[int IhashiResetClr()](./i_resetclr.md)`
+ * `[int IhashiPrintfClr(unsigned int clr, const char* fmt, ...)](./i_printfclr.md)`
+ * `[int IhashiPrintfClrMax(unsigned int clr, const char* fmt, ...)](./i_printfclrmax.md)`
+ * `[int IhashiPrintClr(unsigned int clr, const char* str)](./i_printclr.md)`
+ * `[int IhashiPrintClrMax(unsigned int clr, const char* str)](./i_printclrmax.md)`
 
 ## Macros
 Provides a bunch of macros.
