@@ -23,7 +23,8 @@ Refer to [Macros](./Macros) for a list of macros.
 Always `0`
 
 ## Details
-This function aims to use the full potential of the underlying platform. Unlike [`IhashiSetClr`](./i_setclr), this function may provide different results on different platforms based on the [Parameters](#parameters).  
+This function aims to use the full potential of the underlying platform. Unlike [`IhashiSetClr`](./i_setclr), this function may provide different results on different platforms based on the [Parameters](#parameters).
+
 **For Example:**  
 ```c
 IhashiSetClrMax(IFG_ITALICS);
