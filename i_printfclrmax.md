@@ -28,8 +28,7 @@ A `NULL` terminated `C` string with format specifiers the same as any `printf` f
 The extra parameters required by format of `str`
 
 ## Return Values
-The length of the final formatted string including `NULL` terminating character and `1 byte` padding.
-
+The length of the final formatted string including `NULL` terminating character and `1 byte` padding.  
 So length of string + 2.
 
 ## Details
