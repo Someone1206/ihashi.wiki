@@ -1,5 +1,5 @@
 # ihashi provides the following utilities
-## Functions:
+## Functions
  * [`int IhashiInit()`](./i_init)
  * [`int IhashiSetClr(unsigned int clr)`](./i_setclr)
  * [`int IhashiSetClrMax(unsigned int clr)`](./i_setclrmax)
