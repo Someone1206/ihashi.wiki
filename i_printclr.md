@@ -25,9 +25,12 @@ A `NULL` terminated `C`string
 
 
 ## Details
+This function sets color of `str` using the [`IhashiSetClr`](./i_setclr), therefore, it will produce similar results across different platforms.
+
 If function fails to set the color of `str` refer to [`IhashiInit`](./i_init)
 
 ## See Also
+[`IhashiSetClr`](./i_setclr),
 [`IhashiPrintClrMax`](./i_printclrmax),
 [`IhashiPrintfClr`](./i_printfclr),
 [`IhashiPrintfClrMax`](./i_printfclrmax)

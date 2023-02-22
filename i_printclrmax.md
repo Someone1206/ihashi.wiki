@@ -14,7 +14,7 @@ A combination of color macros `OR(|)`ed together.
 Refer to [Macros](./Macros) for a list of macros.  
 
 **`str`**  
-Type: **const char**  
+Type: **`const char*`**  
 A `NULL` terminated `C`string
 
 ## Return Values

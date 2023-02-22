@@ -1,6 +1,6 @@
 # `IhashiSetClrMax` function
 
-Sets the console color, given by the [`clr`](#clr) parameter.  
+Sets the console color.  
 
 ## Syntax
 ```c
@@ -8,7 +8,7 @@ int IhashiSetClrMax(unsigned int clr)
 ```
 
 ## Parameters
-#### `clr`
+**`clr`**
 A combination of color macros `OR(|)`ed together.  
 Refer to [Macros](./Macros) for a list of macros.
 

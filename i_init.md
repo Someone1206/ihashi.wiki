@@ -1,5 +1,5 @@
 # `IhashiInit` function
----
+
 Initializes context used by `ihashi`.
 
 ## Syntax
