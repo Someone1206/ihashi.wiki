@@ -1,4 +1,7 @@
 - [Home](./Home)
+- [Getting Started!](./gettingStarted)
+  - [Setting Up](./gettingStarted#setting-up)
+  - [Hewwo!](./gettingStarted#hewwo-world!)
 - [Documentation](./Utilities)
   - [Macros](./Macros)
   - [IhashiInit](./i_init)
