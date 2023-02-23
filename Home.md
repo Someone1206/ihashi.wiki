@@ -1,8 +1,16 @@
 # Welcome to the ihashi wiki!
-If you are one of those helpless and directionless developers who is introduced to :rainbow:`ihashi`, you might just be interested in looking through the documentation before using it in your own project.  
+
+This wiki tries to address much about ihashi.  
 
 
-**As goes the saying: It is worth spending 5min on the documentation rather than spending 5 hours frustrating yourself trying to figure out things.**  
+## Naming
+While thinking about a name for the repository, **ihashi** popped up in my mind.  
+It's just a random arrangement of syllables and letters and not actually a word.  
+But I'd like to use **ihashi** to mean **colour**.  
+**ihashi** [*ee-ha-shi*]: colour
 
-
-But you don't care and prolly have already spent much of your time doing the same...
+## For the Gypsies
+Are you one of the few who is aimlessly traveling about, frustrated, overwhelmed and at your wit's end?  
+You might just be looking:eyes: for:  
+How to [Get Started](./gettingStarted) or,  
+The [:scroll:Documentation](./Utilities)
